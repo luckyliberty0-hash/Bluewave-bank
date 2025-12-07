@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BlueWave Bank — Sign in</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="top-header">
+      <div class="brand">
+        <div class="logo">BW</div>
+        <div>
+          <div class="title">BlueWave Bank</div>
+          <div class="subtitle small">Student project — Simulation interface</div>
+        </div>
+      </div>
+      <nav>
+        <span class="small">Local demo | no real money processed</span>
+      </nav>
+    </header>
+
+    <div class="row" style="margin-top:18px">
+      <div class="card" style="flex:1.4">
+        <h3>Sign in</h3>
+        <label>Email</label>
+        <input id="loginEmail" class="input" type="email" placeholder="you@example.com">
+        <label>PIN (4 digits)</label>
+        <input id="loginPin" class="input" type="password" maxlength="6" placeholder="1234">
+        <div class="actions">
+          <button id="loginBtn" class="btn">Sign in</button>
+          <button id="fillDemo" class="btn ghost">Fill sample</button>
+        </div>
+        <div style="margin-top:12px" class="small">Demo users: john@gmail.com / 1234 — sarah@gmail.com / 2222</div>
+      </div>
+
+      <div class="card">
+        <h3>Create account</h3>
+        <label>Full name</label>
+        <input id="regName" class="input" placeholder="Your name">
+        <label>Email</label>
+        <input id="regEmail" class="input" placeholder="you@example.com">
+        <label>Choose PIN</label>
+        <input id="regPin" class="input" maxlength="6" placeholder="4-digit PIN">
+        <div class="actions">
+          <button id="createBtn" class="btn">Create account</button>
+          <button id="learnMore" class="btn ghost">About project</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">BlueWave Bank — Simulation Interface Only</div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    // small page helpers
+    document.getElementById('fillDemo').addEventListener('click', ()=>{
+      document.getElementById('loginEmail').value='john@gmail.com';
+      document.getElementById('loginPin').value='1234';
+    });
+    document.getElementById('learnMore').addEventListener('click', ()=> alert('BlueWave Bank — student project for UI/UX and front-end development.'));
+  </script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BlueWave Bank — Settings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top-header">
+    <div class="brand">
+      <div class="logo">BW</div>
+      <div>
+        <div class="title">BlueWave Bank</div>
+        <div class="subtitle small">Settings</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container" style="padding-top:22px;">
+    <div style="max-width:760px;margin:auto;">
+
+      <div class="card" style="margin-bottom:18px;">
+        <h3>Profile</h3>
+        <label for="setName">Full name</label>
+        <input id="setName" class="input" placeholder="Your full name">
+
+        <label for="setEmail">Email</label>
+        <input id="setEmail" class="input" placeholder="you@example.com">
+
+        <label for="setPin">Change PIN</label>
+        <input id="setPin" type="password" maxlength="6" class="input" placeholder="New 4-digit PIN">
+
+        <div class="actions" style="margin-top:10px">
+          <button id="saveSettings" class="btn">Save changes</button>
+          <button id="deleteAccount" class="btn ghost" style="background:transparent;color:var(--text-soft);border:1px solid rgba(255,255,255,0.04)">Delete account (local)</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Preferences</h3>
+        <label>Theme</label>
+        <div style="display:flex;gap:8px;">
+          <button class="btn ghost" id="prefDark">Black &amp; Emerald</button>
+          <button class="btn ghost" id="prefLight">Light mode (soft)</button>
+        </div>
+
+        <hr>
+
+        <h4 class="small">Security</h4>
+        <p class="small">Session timeout (minutes)</p>
+        <input id="sessionTimeout" class="input" type="number" min="1" max="120" placeholder="30">
+
+        <div class="actions">
+          <button id="savePref" class="btn">Save preferences</button>
+        </div>
+      </div>
+
+      <div class="footer">BlueWave Bank — Simulation Interface Only (for school practice)</div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

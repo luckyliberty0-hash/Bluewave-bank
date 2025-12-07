@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlueWave Bank — Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="black-diamond-bg">
+    <div class="dashboard-container">
+        
+        <header class="dash-header">
+            <div class="logo-mini">◆ BlueWave Bank</div>
+            <a href="profile.html" class="profile-icon">👤</a>
+        </header>
+
+        <section class="balance-card glass-card">
+            <p class="label">Available Balance</p>
+            <h1 id="balanceDisplay">$0.00</h1>
+        </section>
+
+        <section class="dash-actions">
+
+            <a href="transfer.html" class="dash-btn">
+                <div class="icon">⇄</div>
+                <span>Transfer</span>
+            </a>
+
+            <a href="transactions.html" class="dash-btn">
+                <div class="icon">📄</div>
+                <span>Transactions</span>
+            </a>
+
+            <a href="card.html" class="dash-btn">
+                <div class="icon">💳</div>
+                <span>My Card</span>
+            </a>
+
+            <a href="settings.html" class="dash-btn">
+                <div class="icon">⚙️</div>
+                <span>Settings</span>
+            </a>
+
+        </section>
+
+    </div>
+
+    <script src="backend.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
